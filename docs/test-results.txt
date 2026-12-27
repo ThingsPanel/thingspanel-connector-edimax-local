@@ -1,0 +1,18 @@
+=== RUN   TestXMLStrict
+--- PASS: TestXMLStrict (0.00s)
+=== RUN   TestAuthAndReadOnly
+=== RUN   TestAuthAndReadOnly/basic
+=== RUN   TestAuthAndReadOnly/digest
+--- PASS: TestAuthAndReadOnly (0.00s)
+    --- PASS: TestAuthAndReadOnly/basic (0.00s)
+    --- PASS: TestAuthAndReadOnly/digest (0.00s)
+=== RUN   TestNoRedirect
+--- PASS: TestNoRedirect (0.00s)
+=== RUN   TestSDKDiscovery
+--- PASS: TestSDKDiscovery (0.00s)
+=== RUN   TestMockLifecycle
+--- PASS: TestMockLifecycle (3.01s)
+=== RUN   TestLocalMQTTWire
+--- PASS: TestLocalMQTTWire (0.04s)
+PASS
+ok  	github.com/ThingsPanel/thingspanel-connector-edimax-local	3.416s
